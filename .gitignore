@@ -21,3 +21,10 @@ build/
 cmake_install.cmake
 fmt-*.cmake
 fmt.pc
+
+# wyvrnpm-generated — do not commit
+/build/
+/wyvrn_internal/
+/wyvrn.lock
+/CMakePresets.json
+/CMakeUserPresets.json

@@ -1,0 +1,22 @@
+{
+  "name": "fmt",
+  "version": "12.1.0.0",
+  "schemaVersion": 2,
+  "kind": "StaticLib",
+  "description": "TODO: one-line description of fmt",
+  "dependencies": {},
+  "build": {
+    "system": "cmake",
+    "configs": [
+      "Debug",
+      "Release",
+      "RelWithDebInfo",
+      "MinSizeRel"
+    ],
+    "configure": [
+      "-DFMT_TEST=OFF",
+      "-DFMT_DOC=OFF"
+    ],
+    "installDir": "install"
+  }
+}
